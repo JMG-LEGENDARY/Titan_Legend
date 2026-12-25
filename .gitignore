@@ -1,1 +1,68 @@
+dev
+# Unreal Engine - fichiers générés / à ne pas versionner
+# (basé sur github/gitignore UnrealEngine.gitignore)
+
+# Visual Studio / IDE
+.vs/
+*.sln
+*.slnx
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+.vsconfig
+
+# Fichiers objets / libs / exécutables compilés
+*.slo
+*.lo
+*.o
+*.obj
+*.gch
+*.pch
+*.so
+*.dylib
+*.dll
+*.lai
+*.la
+*.a
+*.lib
+*.exe
+*.out
+*.app
+*.ipa
+
+# Projets générés par le moteur
+*.xcodeproj
+*.xcworkspace
+
+# Assets précompilés
+SourceArt/**/*.png
+SourceArt/**/*.tga
+
+# Binaires du jeu / plugins
+Binaries/*
+Plugins/**/Binaries/*
+
+# Builds
+Build/*
+!Build/*/
+Build/*/**
+!Build/*/PakBlacklist*.txt
+!Build/**/*.ico
+
+# Données générées depuis les maps
+*_BuiltData.uasset
+
+# Configuration générée par l'éditeur
+Saved/*
+
+# Fichiers compilés intermédiaires
+Intermediate/*
+Plugins/**/Intermediate/*
+
+# Cache de l'éditeur
+DerivedDataCache/*
+
 .env
+main
